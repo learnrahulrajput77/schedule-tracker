@@ -1,0 +1,93 @@
+[
+  {
+    "id": "wake",
+    "name": "Wake-Up & Hydration",
+    "start": "06:30",
+    "end": "06:45",
+    "category": "Wellness"
+  },
+  {
+    "id": "evac",
+    "name": "Evacuation/ Abhangya",
+    "start": "06:45",
+    "end": "07:00",
+    "category": "Wellness"
+  },
+  {
+    "id": "exercise",
+    "name": "Exercise",
+    "start": "07:00",
+    "end": "08:00",
+    "category": "Fitness"
+  },
+  {
+    "id": "bath",
+    "name": "Bath & Prayer",
+    "start": "08:00",
+    "end": "08:30",
+    "category": "Wellness"
+  },
+  {
+    "id": "learn1",
+    "name": "Learning",
+    "start": "08:30",
+    "end": "10:00",
+    "category": "Learning"
+  },
+  {
+    "id": "break1",
+    "name": "Break/ Commute",
+    "start": "10:00",
+    "end": "10:30",
+    "category": "Break"
+  },
+  {
+    "id": "office1",
+    "name": "Office",
+    "start": "10:30",
+    "end": "12:30",
+    "category": "Work"
+  },
+  {
+    "id": "lunch",
+    "name": "Lunch + relax",
+    "start": "12:30",
+    "end": "13:00",
+    "category": "Break"
+  },
+  {
+    "id": "office2",
+    "name": "Office",
+    "start": "13:00",
+    "end": "19:30",
+    "category": "Work"
+  },
+  {
+    "id": "break2",
+    "name": "Break/ Commute",
+    "start": "19:30",
+    "end": "20:00",
+    "category": "Break"
+  },
+  {
+    "id": "dinner",
+    "name": "Dinner",
+    "start": "20:00",
+    "end": "20:30",
+    "category": "Family"
+  },
+  {
+    "id": "family",
+    "name": "Family Time",
+    "start": "20:30",
+    "end": "21:00",
+    "category": "Family"
+  },
+  {
+    "id": "learn2",
+    "name": "Learning",
+    "start": "21:00",
+    "end": "22:30",
+    "category": "Learning"
+  }
+]
